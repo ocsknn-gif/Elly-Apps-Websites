@@ -90,8 +90,7 @@ export default function AccountantskantoorPage() {
           <p>
             De meeste accountants worden gevonden via Google. Zoektermen als "accountant
             [stad]", "boekhouder MKB" of "belastingaangifte zzp" worden
-            regelmatig gezocht. Wij optimaliseren uw website specifiek voor deze
-            zoekwoorden — zodat u beter vindbaar bent wanneer ondernemers in uw regio op
+            regelmatig gezocht. In het Groei pakket en hoger optimaliseren wij uw website specifiek voor deze zoekwoorden — zodat u beter vindbaar bent wanneer ondernemers in uw regio op
             zoek zijn naar een accountant. Dit is duurzame marketing
             zonder advertentiekosten.
           </p>

@@ -102,7 +102,7 @@ export default function OverOnsPage() {
           <p>
             Onze missie is helder: <strong>elk bedrijf verdient een goede online aanwezigheid.</strong>{' '}
             Of u nu een eenmanszaak bent, een klein team heeft of een groeiend MKB-bedrijf runt —
-            wij zorgen dat u online zichtbaar bent en gevonden wordt door de juiste klanten.
+            wij helpen u online zichtbaar te worden voor de juiste klanten.
           </p>
           <p>
             Wij werken altijd persoonlijk, transparant en resultaatgericht. U ontvangt duidelijke

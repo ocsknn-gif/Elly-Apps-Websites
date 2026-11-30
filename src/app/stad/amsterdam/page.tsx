@@ -66,8 +66,7 @@ export default function AmsterdamPage() {
           <p>
             Elly Apps helpt Amsterdamse MKB-bedrijven om online zichtbaar te worden en te groeien.
             Wij bouwen snelle, professionele websites met basis SEO. In het Groei pakket en hoger richten wij ons op lokale zoekopdrachten in Amsterdam en de omliggende wijken. Of u nu actief bent in
-            Amsterdam-Centrum, Amsterdam-Noord, de Pijp of Oost — wij zorgen dat uw doelgroep
-            u vindt.
+            Amsterdam-Centrum, Amsterdam-Noord, de Pijp of Oost — wij helpen uw doelgroep u te vinden.
           </p>
           <p>
             Lokale SEO voor Amsterdam betekent specifiek targeten op Amsterdamse zoektermen.

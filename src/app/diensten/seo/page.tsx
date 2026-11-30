@@ -74,7 +74,7 @@ export default function DienstenSeoPage() {
         <div className="max-w-4xl mx-auto">
           <p className="text-sm text-brand-strong font-medium mb-2">Diensten</p>
           <h1 className="h1 text-ink">SEO — beter gevonden worden in Google zonder per klik te betalen</h1>
-          <p className="body-lg text-muted mt-4">Lokale SEO voor MKB-bedrijven. Wij zorgen dat uw website gevonden wordt door klanten in uw regio — structureel en duurzaam.</p>
+          <p className="body-lg text-muted mt-4">Lokale SEO voor MKB-bedrijven. Wij werken eraan dat uw website beter gevonden wordt door klanten in uw regio — structureel en duurzaam.</p>
         </div>
       </section>
 

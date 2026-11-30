@@ -71,8 +71,7 @@ export default function UtrechtPage() {
           <p>
             Utrecht heeft een unieke mix van historisch centrum, moderne wijken en een bloeiend
             zakelijk district rondom de NS Hoofdkantoor en Jaarbeurs. Of uw bedrijf zich nu richt
-            op de Utrechtse binnenstad, Leidsche Rijn, Overvecht of Vleuten — wij zorgen dat u
-            zichtbaar bent voor uw lokale doelgroep.
+            op de Utrechtse binnenstad, Leidsche Rijn, Overvecht of Vleuten — wij helpen u zichtbaar te worden voor uw lokale doelgroep.
           </p>
           <p>
             Lokale SEO voor Utrecht richt zich op zoekopdrachten zoals "accountant Utrecht",

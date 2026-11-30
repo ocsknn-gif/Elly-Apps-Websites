@@ -86,7 +86,7 @@ export default function BlogKapperPage() {
           <section>
             <h2>Lokale SEO: gevonden worden op &apos;kapper [uw stad]&apos;</h2>
             <p>
-              De meeste klanten van een kapper wonen in de buurt. Google weet dat en toont lokale resultaten aan mensen bij u in de buurt. Door uw website te optimaliseren voor zoektermen als &quot;kapper Amsterdam&quot; of &quot;kapsalon Utrecht&quot; verschijnt u precies wanneer iemand op zoek is naar een nieuwe kapper. Bij Elly Apps is lokale SEO standaard inbegrepen.
+              De meeste klanten van een kapper wonen in de buurt. Google weet dat en toont lokale resultaten aan mensen bij u in de buurt. Door uw website te optimaliseren voor zoektermen als &quot;kapper Amsterdam&quot; of &quot;kapsalon Utrecht&quot; verschijnt u precies wanneer iemand op zoek is naar een nieuwe kapper. Bij Elly Apps is lokale SEO inbegrepen vanaf het Groei pakket.
             </p>
           </section>
 
@@ -102,7 +102,7 @@ export default function BlogKapperPage() {
           <section>
             <h2>Binnen twee weken online</h2>
             <p>
-              Wij leveren uw kapperwebsite gemiddeld binnen twee weken op. U hoeft zelf niets te regelen — wij verzorgen het ontwerp, de hosting en de SEO. U focust op uw klanten, wij zorgen dat ze u online vinden.
+              Wij leveren uw kapperwebsite gemiddeld binnen twee weken op. U hoeft zelf niets te regelen — wij verzorgen het ontwerp, de hosting en de SEO. U focust op uw klanten, wij werken aan uw online vindbaarheid.
             </p>
           </section>
 
