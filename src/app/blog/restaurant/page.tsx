@@ -95,7 +95,7 @@ export default function BlogRestaurantPage() {
             <p>
               Bij Elly Apps kunt u een{' '}
               <Link href="/branche/restaurant" className="text-brand-strong underline hover:no-underline">professionele restaurantwebsite laten maken</Link>
-              {' '}vanaf €49 per maand inclusief hosting, onderhoud en basis SEO. Het Groei pakket voor €199 per maand voegt daar lokale SEO, stadspagina&apos;s en Google Business optimalisatie aan toe. Alles inbegrepen, geen verrassingen.
+              {' '}vanaf €49 per maand excl. BTW inclusief hosting, onderhoud en basis SEO. Het Groei pakket voor €199 per maand voegt daar lokale SEO, stadspagina&apos;s en Google Business optimalisatie aan toe. Alles inbegrepen, geen verrassingen.
             </p>
           </section>
 

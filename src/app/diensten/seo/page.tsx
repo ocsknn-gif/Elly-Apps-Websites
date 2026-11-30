@@ -40,7 +40,7 @@ const features = [
 const faq = [
   { q: 'Hoe lang duurt het voordat SEO resultaat geeft?', a: 'SEO is een langetermijninvestering. Doorgaans ziet u na 3 tot 6 maanden meetbare resultaten in hogere posities en meer organisch verkeer. Na 6 tot 12 maanden worden de resultaten echt zichtbaar.' },
   { q: 'Is SEO inbegrepen bij uw websites?', a: 'Ja. Basis SEO is inbegrepen in al onze website pakketten. Lokale SEO en Google Business optimalisatie zijn inbegrepen in het Groei pakket en hoger.' },
-  { q: 'Wat kost SEO bij Elly Apps?', a: 'Basis SEO is inbegrepen in onze maandelijkse pakketten vanaf €49/mnd; lokale SEO vanaf het Groei pakket (€199/mnd). Voor uitgebreide SEO-campagnes met contentcreatie en linkbuilding kunt u contact opnemen voor een offerte op maat.' },
+  { q: 'Wat kost SEO bij Elly Apps?', a: 'Basis SEO is inbegrepen in onze maandelijkse pakketten vanaf €49/mnd excl. BTW; lokale SEO vanaf het Groei pakket (€199/mnd). Voor uitgebreide SEO-campagnes met contentcreatie en linkbuilding kunt u contact opnemen voor een offerte op maat.' },
   { q: 'Verschil SEO en Google Ads?', a: 'SEO levert organisch (gratis) verkeer op de lange termijn. Google Ads geeft directe zichtbaarheid, maar u betaalt per klik. Wij adviseren vaak een combinatie: Google Ads voor snelle resultaten, SEO voor duurzame groei.' },
   { q: 'Garanderen jullie positie 1 in Google?', a: 'Nee — dat kan niemand eerlijk garanderen, want Google bepaalt de rankings. Wij werken met meetbare doelen en transparante rapportages zodat u precies weet wat er gebeurt en wat de voortgang is.' },
 ]

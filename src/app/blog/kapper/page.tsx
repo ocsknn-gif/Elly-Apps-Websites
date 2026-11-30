@@ -95,7 +95,7 @@ export default function BlogKapperPage() {
             <p>
               Bij Elly Apps kunt u een{' '}
               <Link href="/branche/kapper" className="text-brand-strong underline hover:no-underline">professionele website laten maken als kapper</Link>
-              {' '}vanaf €49 per maand inclusief hosting, onderhoud en basis SEO. Wilt u ook lokale vindbaarheid in meerdere steden? Dan is het Groei pakket voor €199 per maand de slimste keuze.
+              {' '}vanaf €49 per maand excl. BTW inclusief hosting, onderhoud en basis SEO. Wilt u ook lokale vindbaarheid in meerdere steden? Dan is het Groei pakket voor €199 per maand de slimste keuze.
             </p>
           </section>
 

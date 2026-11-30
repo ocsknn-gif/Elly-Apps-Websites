@@ -81,8 +81,7 @@ export default function FysiotherapeutPage() {
           </p>
           <p>
             Lokale SEO is essentieel. Zoekopdrachten als "fysiotherapeut [stad]" of "fysiotherapie
-            rugklachten [regio]" leveren directe nieuwe patiënten op. Wij optimaliseren uw website
-            en Google Business Profile zodat u op de juiste momenten zichtbaar bent.
+            rugklachten [regio]" leveren directe nieuwe patiënten op. In het Groei pakket en hoger optimaliseren wij uw website en Google Business Profile, zodat u op de juiste momenten zichtbaar bent.
           </p>
         </div>
       </section>
@@ -94,7 +93,7 @@ export default function FysiotherapeutPage() {
             'Online afsprakensysteem (optionele uitbreiding)',
             'Behandelingsoverzicht per specialisatie',
             'Teampagina en specialisaties',
-            'Lokale SEO voor uw regio',
+            'Lokale SEO voor uw regio in het Groei pakket en hoger',
             'Verwijzers-sectie',
             'Contactformulier met privacyverklaring',
           ].map((f) => (

@@ -66,7 +66,7 @@ export default function DenHaagPage() {
           <p>
             Elly Apps bouwt professionele websites voor MKB-bedrijven in Den Haag en de Haagse
             regio, inclusief Rijswijk, Zoetermeer, Delft, Leidschendam en Wassenaar. Onze
-            websites zijn geoptimaliseerd voor lokale zoekopdrachten zodat Haagse klanten u
+            websites hebben basis SEO. In het Groei pakket en hoger richten wij ons op lokale zoekopdrachten, zodat Haagse klanten u
             vinden wanneer ze zoeken naar uw diensten.
           </p>
           <p>
@@ -78,8 +78,8 @@ export default function DenHaagPage() {
           <p>
             Lokale SEO voor Den Haag richt zich op specifieke Haagse zoekopdrachten.
             "Loodgieter Den Haag Centrum", "kapper Scheveningen" of "fysiotherapeut
-            Leidschendam" — wij zorgen dat u bij de juiste zoekopdrachten verschijnt. Onze
-            aanpak combineert technische SEO, lokale content en Google Business optimalisatie
+            Leidschendam" — in het Groei pakket en hoger werken wij aan uw zichtbaarheid op zulke zoekopdrachten. Onze
+            aanpak in die pakketten combineert technische SEO, lokale content en Google Business optimalisatie
             voor maximale zichtbaarheid.
           </p>
           <p>
@@ -94,12 +94,12 @@ export default function DenHaagPage() {
       <section className="section px-4 sm:px-6 lg:px-8 bg-surface" aria-label="Kenmerken">
         <div className="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-4">
           {[
-            'Lokale SEO voor Den Haag en regio',
-            'Google Business Profile optimalisatie',
+            'Basis SEO; lokale SEO voor Den Haag en regio in het Groei pakket en hoger',
+            'Google Business Profile optimalisatie in het Groei pakket en hoger',
             'Meertalig (NL/EN) mogelijk',
             'Snel live — gemiddeld binnen 2 weken',
             'Hosting en onderhoud inbegrepen',
-            'Vaste maandprijs vanaf €49',
+            'Vaste maandprijs vanaf €49 excl. BTW',
           ].map((f) => (
             <div key={f} className="flex items-center gap-3 body text-ink">
               <CheckCircleIcon className="size-5 text-brand shrink-0" aria-hidden="true" />

@@ -65,7 +65,7 @@ export default function UtrechtPage() {
           <p>
             Elly Apps bouwt professionele websites voor MKB-bedrijven in Utrecht en de Utrechtse
             regio, inclusief Nieuwegein, IJsselstein, Woerden, Zeist en De Bilt. Wij kennen de
-            lokale markt en optimaliseren uw website voor de zoektermen die Utrechtse klanten
+            lokale markt en optimaliseren in het Groei pakket en hoger uw website voor de zoektermen die Utrechtse klanten
             daadwerkelijk gebruiken.
           </p>
           <p>
@@ -76,7 +76,7 @@ export default function UtrechtPage() {
           </p>
           <p>
             Lokale SEO voor Utrecht richt zich op zoekopdrachten zoals "accountant Utrecht",
-            "kinderopvang Utrecht-West" of "schilder Zeist". Wij verwerken deze termen
+            "kinderopvang Utrecht-West" of "schilder Zeist". In het Groei pakket en hoger verwerken wij deze termen
             strategisch in uw website en optimaliseren uw Google Business Profile. Zo bent
             u beter vindbaar in de lokale zoekresultaten en Google Maps wanneer potentiële klanten
             zoeken.
@@ -93,12 +93,12 @@ export default function UtrechtPage() {
       <section className="section px-4 sm:px-6 lg:px-8 bg-surface" aria-label="Kenmerken">
         <div className="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-4">
           {[
-            'Lokale SEO voor Utrecht en regio',
-            'Google Business Profile optimalisatie',
+            'Basis SEO; lokale SEO voor Utrecht en regio in het Groei pakket en hoger',
+            'Google Business Profile optimalisatie in het Groei pakket en hoger',
             'Snel live — gemiddeld binnen 2 weken',
             'Alle wijken en omliggende gemeenten',
             'Hosting en onderhoud inbegrepen',
-            'Vaste maandprijs vanaf €49',
+            'Vaste maandprijs vanaf €49 excl. BTW',
           ].map((f) => (
             <div key={f} className="flex items-center gap-3 body text-ink">
               <CheckCircleIcon className="size-5 text-brand shrink-0" aria-hidden="true" />

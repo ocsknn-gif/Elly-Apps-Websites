@@ -10,7 +10,7 @@ import { websitePakketten } from '@/lib/pakketten'
 export const metadata: Metadata = {
   title: 'Wat kost een website? Prijzen vanaf €49 p/m | Elly Apps',
   description:
-    'Transparante vaste maandprijzen voor websites, SEO, Google Ads, social media en apps. Websites vanaf €49 per maand. Geen verborgen kosten.',
+    'Transparante vaste maandprijzen voor websites, SEO, Google Ads, social media en apps. Websites vanaf €49 per maand excl. BTW. Geen verborgen kosten.',
   alternates: { canonical: 'https://elly-apps.nl/prijzen' },
   openGraph: {
     type: 'website',
@@ -253,7 +253,7 @@ export default function PrijzenPage({
 
           {/* Vergelijking banner */}
           <div className="max-w-3xl mx-auto text-center bg-bg rounded-2xl px-6 py-4 text-sm text-muted border border-line">
-            <span className="font-semibold text-brand-strong">Elly Apps:</span> vanaf €49/maand — inclusief hosting, basis SEO en onderhoud.
+            <span className="font-semibold text-brand-strong">Elly Apps:</span> vanaf €49/maand excl. BTW — inclusief hosting, basis SEO en onderhoud.
           </div>
 
           {/* Tabs */}

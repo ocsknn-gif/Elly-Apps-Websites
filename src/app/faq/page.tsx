@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 const faqItems = [
   {
     q: 'Wat kost een website laten maken bij Elly Apps?',
-    a: 'Bij Elly Apps betaalt u een vaste maandprijs zonder verborgen kosten. Het Starter pakket begint vanaf €49 per maand met een eenmalige setup van €299. Het Groei pakket kost €199 per maand met een eenmalige setup van €499. Het Pro pakket heeft een eenmalige setup van €799 met een maandprijs op aanvraag.',
+    a: 'Bij Elly Apps betaalt u een vaste maandprijs zonder verborgen kosten. Het Starter pakket begint vanaf €49 per maand excl. BTW met een eenmalige setup van €299. Het Groei pakket kost €199 per maand met een eenmalige setup van €499. Het Pro pakket heeft een eenmalige setup van €799 met een maandprijs op aanvraag.',
   },
   {
     q: 'Hoe snel wordt mijn website opgeleverd?',

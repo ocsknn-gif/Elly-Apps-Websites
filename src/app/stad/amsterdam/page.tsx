@@ -65,15 +65,14 @@ export default function AmsterdamPage() {
           </p>
           <p>
             Elly Apps helpt Amsterdamse MKB-bedrijven om online zichtbaar te worden en te groeien.
-            Wij bouwen snelle, professionele websites die geoptimaliseerd zijn voor lokale
-            zoekopdrachten in Amsterdam en de omliggende wijken. Of u nu actief bent in
+            Wij bouwen snelle, professionele websites met basis SEO. In het Groei pakket en hoger richten wij ons op lokale zoekopdrachten in Amsterdam en de omliggende wijken. Of u nu actief bent in
             Amsterdam-Centrum, Amsterdam-Noord, de Pijp of Oost — wij zorgen dat uw doelgroep
             u vindt.
           </p>
           <p>
             Lokale SEO voor Amsterdam betekent specifiek targeten op Amsterdamse zoektermen.
             Denk aan "loodgieter Amsterdam-West", "kapper De Pijp" of "fysiotherapeut
-            Amsterdam-Noord". Wij doen uitgebreid zoekwoordonderzoek voor uw specifieke situatie
+            Amsterdam-Noord". In het Groei pakket en hoger doen wij zoekwoordonderzoek voor uw specifieke situatie
             en verwerken die termen strategisch in uw website. Combineer dit met een volledig
             geoptimaliseerd Google Business Profile en u bent beter vindbaar in de lokale resultaten.
           </p>
@@ -94,12 +93,12 @@ export default function AmsterdamPage() {
       <section className="section px-4 sm:px-6 lg:px-8 bg-surface" aria-label="Kenmerken">
         <div className="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-4">
           {[
-            'Lokale SEO voor Amsterdam en wijken',
-            'Google Business Profile optimalisatie',
+            'Basis SEO; lokale SEO voor Amsterdam en wijken in het Groei pakket en hoger',
+            'Google Business Profile optimalisatie in het Groei pakket en hoger',
             'Snel live — gemiddeld binnen 2 weken',
             'Tweetalig (NL/EN) mogelijk',
             'Hosting en onderhoud inbegrepen',
-            'Vaste maandprijs vanaf €49',
+            'Vaste maandprijs vanaf €49 excl. BTW',
           ].map((f) => (
             <div key={f} className="flex items-center gap-3 body text-ink">
               <CheckCircleIcon className="size-5 text-brand shrink-0" aria-hidden="true" />

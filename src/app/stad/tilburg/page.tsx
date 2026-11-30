@@ -28,10 +28,10 @@ export const metadata: Metadata = {
 }
 
 const faq = [
-  { q: 'Hoe zorg je dat ik gevonden word in Tilburg op Google?', a: 'We optimaliseren uw website specifiek voor Tilburg en omgeving. We verwerken lokale zoektermen zoals "website laten maken Tilburg" in uw paginateksten, titels en meta descriptions. Daarnaast zorgen we dat uw Google Business-profiel correct is ingesteld.' },
+  { q: 'Hoe zorg je dat ik gevonden word in Tilburg op Google?', a: 'In het Groei pakket en hoger optimaliseren wij uw website specifiek voor Tilburg en omgeving. Wij verwerken dan lokale zoektermen zoals "website laten maken Tilburg" in uw paginateksten, titels en meta descriptions. Ook zorgen wij dat uw Google Business-profiel correct is ingesteld.' },
   { q: 'Hoe snel kan mijn website live staan in Tilburg?', a: 'Gemiddeld staat uw website binnen twee weken live. Na een kort intakegesprek verwerken wij alles voor u.' },
   { q: 'Maken jullie websites voor alle branches in Tilburg?', a: 'Ja, absoluut. We bouwen websites voor alle soorten Tilburgse bedrijven — van restaurants en winkels tot loodgieters, kappers, accountants en MKB-bedrijven.' },
-  { q: 'Is een website voor een klein Tilburgs bedrijf betaalbaar?', a: 'Absoluut. Onze websites beginnen vanaf €49 per maand met een eenmalige setup van €299, inclusief hosting, onderhoud en basis SEO.' },
+  { q: 'Is een website voor een klein Tilburgs bedrijf betaalbaar?', a: 'Absoluut. Onze websites beginnen vanaf €49 per maand excl. BTW met een eenmalige setup van €299, inclusief hosting, onderhoud en basis SEO.' },
   { q: 'Werken jullie ook in de regio rondom Tilburg?', a: 'Ja, we bedienen ook ondernemers in Waalwijk, Dongen, Goirle, Gilze en omliggende gemeenten rondom Tilburg. Ook wijken als Reeshof, Berkel-Enschot en Udenhout bedienen wij.' },
   { q: 'Kan ik ook een webshop laten maken in Tilburg?', a: 'Ja, we bouwen ook webshops voor Tilburgse ondernemers — snel, veilig en goed vindbaar in Google Tilburg.' },
 ]
@@ -72,8 +72,8 @@ export default function TilburgPage() {
       <section className="section px-4 sm:px-6 lg:px-8 bg-bg">
         <div className="max-w-4xl mx-auto space-y-5 body text-muted">
           <p>Tilburg is de zesde stad van Nederland en een van de snelst groeiende steden van Noord-Brabant. Met een actieve maakindustrie en een groeiende dienstensector is de concurrentie groot. Klanten zoeken altijd eerst online voordat ze contact opnemen.</p>
-          <p>Elly Apps bouwt voor Tilburgse ondernemers websites die geoptimaliseerd zijn voor lokale vindbaarheid. Wij werken met een AI-gedreven aanpak. Van het centrum tot Reeshof, Berkel-Enschot en Udenhout — wij zorgen dat klanten u vinden.</p>
-          <p>Een effectieve website voor een Tilburgs bedrijf bevat altijd een duidelijke omschrijving van uw diensten, uw werkgebied in Tilburg en omgeving, klantbeoordelingen, een contactformulier en lokale SEO-optimalisatie. We voegen lokale content toe zodat u optimaal vindbaar bent, ook in de regio Waalwijk, Dongen en Goirle. Onze websites zijn volledig beheerd: hosting, SSL, updates en technisch onderhoud zijn inbegrepen.</p>
+          <p>Elly Apps bouwt voor Tilburgse ondernemers websites met basis SEO; lokale vindbaarheid pakken wij aan in het Groei pakket en hoger. Wij werken met een AI-gedreven aanpak. Van het centrum tot Reeshof, Berkel-Enschot en Udenhout — wij helpen klanten u te vinden.</p>
+          <p>Een effectieve website voor een Tilburgs bedrijf bevat altijd een duidelijke omschrijving van uw diensten, uw werkgebied in Tilburg en omgeving, klantbeoordelingen, en een contactformulier. Lokale SEO-optimalisatie zit in het Groei pakket en hoger. In het Groei pakket en hoger voegen wij lokale content toe zodat u optimaal vindbaar bent, ook in de regio Waalwijk, Dongen en Goirle. Onze websites zijn volledig beheerd: hosting, SSL, updates en technisch onderhoud zijn inbegrepen.</p>
         </div>
       </section>
 

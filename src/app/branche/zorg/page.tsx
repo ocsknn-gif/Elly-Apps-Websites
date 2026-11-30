@@ -33,7 +33,7 @@ const faq = [
   { q: 'Kan ik een patiëntenportaal koppelen?', a: 'Koppelingen met bestaande patiëntenportalen of EPD-systemen zijn op aanvraag mogelijk, in overleg en afhankelijk van uw huidige software.' },
   { q: 'Is mijn website toegankelijk voor mensen met een beperking?', a: 'Wij letten op toegankelijkheid, zodat ook patiënten met een visuele of motorische beperking uw website goed kunnen gebruiken.' },
   { q: 'Wat als ik al een zorgwebsite heb?', a: 'Dan analyseren wij uw huidige website gratis op SEO, snelheid en conversie. Daarna kunt u kiezen voor een volledige redesign of gerichte verbeteringen.' },
-  { q: 'Wat kost een zorgwebsite?', a: 'Een professionele zorgwebsite via Elly Apps begint vanaf €299 eenmalig + €49 per maand, inclusief hosting, onderhoud en basis SEO-optimalisatie.' },
+  { q: 'Wat kost een zorgwebsite?', a: 'Een professionele zorgwebsite via Elly Apps begint vanaf €299 eenmalig + €49 per maand excl. BTW, inclusief hosting, onderhoud en basis SEO-optimalisatie.' },
 ]
 
 // Schema komt uit dezelfde items als de zichtbare FAQ, zodat ze altijd gelijk lopen
@@ -67,9 +67,9 @@ export default function ZorgPage() {
           <p>Elke dag zoeken mensen in uw regio online naar een zorgverlener. Ze lezen reviews, bekijken uw behandelaanbod en willen direct een afspraak kunnen maken — zonder te bellen. Als uw praktijk daar niet professioneel zichtbaar is, kiezen ze voor een concurrent die dat wél is.</p>
           <p>Een zorgwebsite is meer dan een digitale visitekaart. Het is uw eerste indruk, uw online spreekuur en uw belangrijkste instrument om nieuwe patiënten te bereiken. Bij Elly Apps bouwen we zorgwebsites die niet alleen vertrouwen uitstralen, maar ook technisch correct zijn opgebouwd zodat Google u vindt.</p>
           <p>Een goede zorgwebsite bevat: een duidelijk overzicht van uw behandelingen en specialisaties, informatie over uw team en werkwijze, uw praktijklocatie en bereikbaarheid, klantbeoordelingen en een contactformulier met privacyverklaring.</p>
-          <p>De meeste patiënten zoeken lokaal — &quot;huisarts Amsterdam&quot; of &quot;fysiotherapeut Den Haag&quot;. Met lokale SEO zorgen wij dat uw praktijk beter vindbaar is bij mensen in uw regio. Google Business optimalisatie is standaard inbegrepen in ons Groei pakket.</p>
+          <p>De meeste patiënten zoeken lokaal — &quot;huisarts Amsterdam&quot; of &quot;fysiotherapeut Den Haag&quot;. Met lokale SEO, vanaf het Groei pakket, zorgen wij dat uw praktijk beter vindbaar is bij mensen in uw regio. Google Business optimalisatie is standaard inbegrepen in ons Groei pakket.</p>
           <p>Wilt u dat patiënten zelf een afspraak kunnen inplannen, ook buiten kantooruren? Dan kunt u een online afspraakmodule als aparte uitbreiding laten toevoegen. De prijs is afhankelijk van uw wensen; vraag een vrijblijvende offerte aan.</p>
-          <p>Een professionele zorgwebsite via Elly Apps begint vanaf €299 eenmalig + €49 per maand, inclusief hosting, onderhoud en SEO-optimalisatie. Er zijn geen verborgen kosten.</p>
+          <p>Een professionele zorgwebsite via Elly Apps begint vanaf €299 eenmalig + €49 per maand excl. BTW, inclusief hosting, onderhoud en SEO-optimalisatie. Er zijn geen verborgen kosten.</p>
         </div>
       </section>
 
@@ -79,8 +79,8 @@ export default function ZorgPage() {
           {[
             'Privacyverklaring en cookiebeheer',
             'Online afspraakmodule (optionele uitbreiding)',
-            'Lokale SEO voor uw regio',
-            'Google Business Profile optimalisatie',
+            'Lokale SEO voor uw regio in het Groei pakket en hoger',
+            'Google Business Profile optimalisatie in het Groei pakket en hoger',
             'Wij letten op toegankelijkheid',
             'Hosting, SSL en onderhoud inbegrepen',
             'Koppelingen op aanvraag, in overleg',
