@@ -31,8 +31,8 @@ const faq = [
   { q: 'Hoe vraag ik online offertes aan via mijn website?', a: 'We integreren een online offerteformulier in uw website. Potentiële klanten kunnen eenvoudig hun gegevens en wensen invullen. U ontvangt de aanvraag direct in uw e-mail en kunt snel reageren. Dit verlaagt de drempel voor klanten om contact op te nemen.' },
   { q: 'Kan ik klantreviews tonen op mijn website?', a: 'Ja. We zorgen dat uw Google-reviews automatisch worden weergegeven op uw website. Positieve beoordelingen van eerdere klanten wekken vertrouwen.' },
   { q: 'Hoe zorg je dat ik gevonden word in mijn werkgebied?', a: 'In het Groei pakket en hoger optimaliseren we uw website voor de steden en regio\'s waar u actief bent, met stadspagina\'s zodat u ook vindbaar kunt zijn op zoekopdrachten als "schilder Amsterdam" of "schildersbedrijf Utrecht".' },
-  { q: 'Is een website voor een klein schildersbedrijf de investering waard?', a: 'Schilderswebsites via Elly Apps beginnen vanaf €49 per maand. Uw website is 24/7 zichtbaar, ook als u zelf aan het werk bent.' },
-  { q: 'Wat kost een website voor een schildersbedrijf?', a: 'Een schilderswebsite via Elly Apps kost vanaf €49 per maand met een eenmalige setup van €299. Dit is inclusief hosting, onderhoud en basis SEO. Er zijn geen verborgen kosten.' },
+  { q: 'Is een website voor een klein schildersbedrijf de investering waard?', a: 'Schilderswebsites via Elly Apps beginnen vanaf €49 per maand excl. BTW. Uw website is 24/7 zichtbaar, ook als u zelf aan het werk bent.' },
+  { q: 'Wat kost een website voor een schildersbedrijf?', a: 'Een schilderswebsite via Elly Apps kost vanaf €49 per maand excl. BTW met een eenmalige setup van €299. Dit is inclusief hosting, onderhoud en basis SEO. Er zijn geen verborgen kosten.' },
   { q: 'Hoe snel kan mijn schilderswebsite online?', a: 'Gemiddeld staat uw website binnen twee weken live. Na een kort intakegesprek verwerken wij alles voor u — inclusief uw portfolio, diensten en werkgebied.' },
 ]
 
@@ -70,7 +70,7 @@ export default function SchilderPage() {
           <p>Een goede website voor een schildersbedrijf laat uw vakmanschap zien. Met een portfolio van eerder uitgevoerde projecten, een duidelijk overzicht van uw diensten en een online offerteformulier maakt u het potentiële klanten zo makkelijk mogelijk om voor u te kiezen.</p>
           <p>Elly Apps bouwt schilderswebsites die goed vindbaar zijn op Google. Wij werken met een AI-gedreven aanpak. Zit u in een grote stad? Bekijk dan onze pagina's over <Link href="/stad/amsterdam" className="text-brand-strong underline hover:no-underline">website laten maken in Amsterdam</Link>, <Link href="/stad/utrecht" className="text-brand-strong underline hover:no-underline">website laten maken in Utrecht</Link> en <Link href="/stad/rotterdam" className="text-brand-strong underline hover:no-underline">website laten maken in Rotterdam</Link>.</p>
           <h2 className="h2 text-ink pt-6">Wat kost een schilderswebsite?</h2>
-          <p>Een professionele schilderswebsite via Elly Apps begint vanaf €49 per maand, inclusief portfolio, online offerteformulier, basis SEO en een klikbaar telefoonnummer. Geen verborgen kosten, geen technische zorgen.</p>
+          <p>Een professionele schilderswebsite via Elly Apps begint vanaf €49 per maand excl. BTW, inclusief portfolio, online offerteformulier, basis SEO en een klikbaar telefoonnummer. Geen verborgen kosten, geen technische zorgen.</p>
         </div>
       </section>
 

@@ -40,7 +40,7 @@ const faqItems = [
   { q: 'Wat moet er op de website van een accountantskantoor staan?', a: 'Een goede accountantswebsite bevat minimaal: een duidelijke dienstenpagina (jaarrekening, belastingaangifte, loonadministratie), een over-ons sectie met de expertise van uw team, klantcases of testimonials, contactgegevens en een contactformulier. Content die op zoekwoorden als "accountant [stad]" is afgestemd, helpt bij vindbaarheid.' },
   { q: 'Hoe onderscheidt een accountantswebsite zich van de concurrentie?', a: 'De meeste accountantswebsites zien er hetzelfde uit. U onderscheidt zich door concreet te zijn: welke sectoren bedient u, welke bedrijfsgroottes, welke specifieke expertise? Wij helpen u dit helder te verwoorden en te vertalen naar een website die direct vertrouwen wekt.' },
   { q: 'Kan ik een klantomgeving toevoegen?', a: 'Een klantportaal waar cliënten documenten kunnen uploaden en downloaden is op aanvraag mogelijk, in overleg. Dit bespaart veel heen-en-weer mailen en verhoogt de professionele uitstraling.' },
-  { q: 'Is een accountantswebsite duur?', a: 'Bij Elly Apps betaalt u €299 eenmalige setup en €49 per maand. Dat is inclusief hosting, SSL, updates en basis SEO. Er zijn geen verborgen kosten.' },
+  { q: 'Is een accountantswebsite duur?', a: 'Bij Elly Apps betaalt u €299 eenmalige setup en €49 per maand excl. BTW. Dat is inclusief hosting, SSL, updates en basis SEO. Er zijn geen verborgen kosten.' },
 ]
 
 export default function AccountantskantoorPage() {
@@ -90,8 +90,7 @@ export default function AccountantskantoorPage() {
           <p>
             De meeste accountants worden gevonden via Google. Zoektermen als "accountant
             [stad]", "boekhouder MKB" of "belastingaangifte zzp" worden
-            regelmatig gezocht. Wij optimaliseren uw website specifiek voor deze
-            zoekwoorden — zodat u beter vindbaar bent wanneer ondernemers in uw regio op
+            regelmatig gezocht. In het Groei pakket en hoger optimaliseren wij uw website specifiek voor deze zoekwoorden — zodat u beter vindbaar bent wanneer ondernemers in uw regio op
             zoek zijn naar een accountant. Dit is duurzame marketing
             zonder advertentiekosten.
           </p>
@@ -121,7 +120,7 @@ export default function AccountantskantoorPage() {
             'SEO voor "accountant [stad]" zoektermen',
             'Klantportaal op aanvraag, in overleg',
             'Specialisatie landingspagina\'s',
-            'Google Business optimalisatie',
+            'Google Business optimalisatie in het Groei pakket en hoger',
             'Volledig beheerd, vaste prijs',
           ].map((f) => (
             <div key={f} className="flex items-center gap-3 body text-ink">

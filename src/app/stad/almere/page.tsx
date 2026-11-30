@@ -28,10 +28,10 @@ export const metadata: Metadata = {
 }
 
 const faq = [
-  { q: 'Hoe zorg je dat ik gevonden word in Almere op Google?', a: 'We optimaliseren uw website specifiek voor Almere en omgeving. We verwerken lokale zoektermen zoals "website laten maken Almere" in uw paginateksten, titels en meta descriptions. Daarnaast zorgen we dat uw Google Business-profiel correct is ingesteld met uw Almeerse vestiging.' },
+  { q: 'Hoe zorg je dat ik gevonden word in Almere op Google?', a: 'In het Groei pakket en hoger optimaliseren wij uw website specifiek voor Almere en omgeving. Wij verwerken dan lokale zoektermen zoals "website laten maken Almere" in uw paginateksten, titels en meta descriptions. Ook zorgen wij dat uw Google Business-profiel correct is ingesteld met uw Almeerse vestiging.' },
   { q: 'Hoe snel kan mijn website live staan in Almere?', a: 'Gemiddeld staat uw website binnen twee weken live. Na een kort intakegesprek verwerken wij alles voor u. U hoeft niets technisch te doen.' },
   { q: 'Maken jullie websites voor alle branches in Almere?', a: 'Ja, absoluut. We bouwen websites voor alle soorten Almeerse bedrijven — van restaurants en winkels tot loodgieters, kappers, accountants en MKB-bedrijven.' },
-  { q: 'Is een website voor een klein Almeers bedrijf betaalbaar?', a: 'Absoluut. Onze websites beginnen vanaf €49 per maand met een eenmalige setup van €299, inclusief hosting, onderhoud en basis SEO. Eén nieuwe klant per maand verdient dit ruimschoots terug.' },
+  { q: 'Is een website voor een klein Almeers bedrijf betaalbaar?', a: 'Absoluut. Onze websites beginnen vanaf €49 per maand excl. BTW met een eenmalige setup van €299, inclusief hosting, onderhoud en basis SEO. Eén nieuwe klant per maand verdient dit ruimschoots terug.' },
   { q: 'Werken jullie ook in de regio rondom Almere?', a: 'Ja, we bedienen ook ondernemers in Lelystad, Zeewolde, Huizen, Bussum en andere gemeenten rondom Almere.' },
   { q: 'Kan ik ook een webshop laten maken in Almere?', a: 'Ja, we bouwen ook webshops voor Almeerse ondernemers — snel, veilig en goed vindbaar in Google Almere.' },
 ]
@@ -72,9 +72,9 @@ export default function AlmerePage() {
       <section className="section px-4 sm:px-6 lg:px-8 bg-bg">
         <div className="max-w-4xl mx-auto space-y-5 body text-muted">
           <p>Almere is één van de snelst groeiende steden van Nederland. Met actieve bedrijven in vrijwel elke branche is de concurrentie groot. Klanten zoeken altijd eerst online voordat ze contact opnemen. Zonder professionele website mist uw bedrijf dagelijks kansen aan concurrenten die wél goed vindbaar zijn in Almere.</p>
-          <p>Elly Apps bouwt voor Almeerse ondernemers websites die niet alleen mooi zijn, maar ook gevonden worden. Met lokale SEO zorgen we dat uw website verschijnt wanneer mensen in Almere zoeken naar uw dienst. Van Almere Stad tot Almere Buiten en Almere Haven — wij zorgen dat klanten u vinden.</p>
-          <p>Een effectieve website voor een Almeers bedrijf bevat altijd een duidelijke omschrijving van uw diensten, uw werkgebied in Almere en omgeving, klantbeoordelingen, een contactformulier en lokale SEO-optimalisatie. Door uw website te optimaliseren voor zoektermen als "website laten maken Almere" of "webdesign Almere" verschijnt u precies wanneer Almeerse ondernemers u nodig hebben.</p>
-          <p>Elly Apps werkt voor alle soorten Almeerse bedrijven: restaurants, loodgieters, kappers, accountants, bouwbedrijven en meer. Elke website wordt op maat gemaakt met lokale SEO zodat u gevonden wordt door klanten in uw specifieke buurt of wijk. Onze websites zijn volledig beheerd: hosting, SSL, updates en technisch onderhoud zijn inbegrepen.</p>
+          <p>Elly Apps bouwt voor Almeerse ondernemers websites die niet alleen mooi zijn, maar ook gevonden worden. Met lokale SEO, vanaf het Groei pakket, werken we eraan dat uw website verschijnt wanneer mensen in Almere zoeken naar uw dienst. Van Almere Stad tot Almere Buiten en Almere Haven — wij helpen klanten u te vinden.</p>
+          <p>Een effectieve website voor een Almeers bedrijf bevat altijd een duidelijke omschrijving van uw diensten, uw werkgebied in Almere en omgeving, klantbeoordelingen, en een contactformulier. Lokale SEO-optimalisatie zit in het Groei pakket en hoger. In het Groei pakket en hoger optimaliseren wij uw website voor zoektermen als "website laten maken Almere" of "webdesign Almere" verschijnt u precies wanneer Almeerse ondernemers u nodig hebben.</p>
+          <p>Elly Apps werkt voor alle soorten Almeerse bedrijven: restaurants, loodgieters, kappers, accountants, bouwbedrijven en meer. Elke website wordt op maat gemaakt. In het Groei pakket en hoger zetten wij lokale SEO in, zodat u beter gevonden wordt door klanten in uw specifieke buurt of wijk. Onze websites zijn volledig beheerd: hosting, SSL, updates en technisch onderhoud zijn inbegrepen.</p>
         </div>
       </section>
 

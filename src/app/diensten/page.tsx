@@ -73,7 +73,7 @@ const diensten = [
     hoe scoort u nu, en wat doen uw concurrenten? Op basis hiervan stellen we een persoonlijk
     SEO-plan op. Vervolgens optimaliseren wij de technische basis van uw website, schrijven we
     SEO-sterke teksten en bouwen we aan uw online autoriteit. Lokale SEO is een van onze
-    specialiteiten: wij zorgen dat u gevonden wordt door klanten in uw regio. Via Google Business
+    specialiteiten (bij onze websitepakketten vanaf het Groei pakket): wij werken eraan dat u gevonden wordt door klanten in uw regio. Via Google Business
     Profile optimalisatie, lokale zoekwoorden en consistente NAP-vermeldingen verbeteren wij uw
     lokale zichtbaarheid structureel. Elke maand ontvangt u een helder rapport met uw resultaten.`,
   },

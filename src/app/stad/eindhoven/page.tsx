@@ -66,8 +66,7 @@ export default function EindhovenPage() {
           <p>
             Elly Apps bouwt professionele websites voor MKB-bedrijven in Eindhoven en de
             Brabantse regio, inclusief Veldhoven, Helmond, Best, Waalre en Geldrop-Mierlo.
-            Onze websites zijn snel, mobielvriendelijk en geoptimaliseerd voor lokale
-            zoekopdrachten zodat Eindhovense klanten u vinden.
+            Onze websites zijn snel en mobielvriendelijk, met basis SEO. In het Groei pakket en hoger richten wij ons op lokale zoekopdrachten, zodat Eindhovense klanten u vinden.
           </p>
           <p>
             Eindhoven groeit snel. De stad trekt steeds meer expats en internationale
@@ -78,8 +77,7 @@ export default function EindhovenPage() {
           <p>
             Lokale SEO voor Eindhoven richt zich op specifieke zoekopdrachten van Eindhovense
             consumenten en bedrijven. "Schilder Eindhoven", "kinderopvang Woensel" of
-            "accountant Veldhoven" — wij zorgen dat uw website en Google Business Profile
-            optimaal scoren op de zoekopdrachten die voor uw bedrijf het meest waardevol zijn.
+            "accountant Veldhoven" — in het Groei pakket en hoger optimaliseren wij uw website en Google Business Profile voor de zoekopdrachten die voor uw bedrijf het meest waardevol zijn.
           </p>
           <p>
             Net als Eindhovense bedrijven zelf zijn wij pragmatisch en resultaatgericht. Wij
@@ -93,12 +91,12 @@ export default function EindhovenPage() {
       <section className="section px-4 sm:px-6 lg:px-8 bg-surface" aria-label="Kenmerken">
         <div className="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-4">
           {[
-            'Lokale SEO voor Eindhoven en regio',
-            'Google Business Profile optimalisatie',
+            'Basis SEO; lokale SEO voor Eindhoven en regio in het Groei pakket en hoger',
+            'Google Business Profile optimalisatie in het Groei pakket en hoger',
             'Tweetalig (NL/EN) mogelijk',
             'Snel live — gemiddeld binnen 2 weken',
             'Hosting en onderhoud inbegrepen',
-            'Vaste maandprijs vanaf €49',
+            'Vaste maandprijs vanaf €49 excl. BTW',
           ].map((f) => (
             <div key={f} className="flex items-center gap-3 body text-ink">
               <CheckCircleIcon className="size-5 text-brand shrink-0" aria-hidden="true" />

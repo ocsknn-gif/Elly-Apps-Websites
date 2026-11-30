@@ -65,8 +65,7 @@ export default function RotterdamPage() {
           <p>
             Wij bouwen professionele websites voor MKB-bedrijven in Rotterdam en de regio —
             inclusief Capelle aan den IJssel, Barendrecht, Schiedam en Spijkenisse. Onze websites
-            zijn snel, mobielvriendelijk en geoptimaliseerd voor lokale zoekopdrachten in
-            Rotterdam. Zo wordt u gevonden door klanten die actief zoeken naar uw dienst of
+            zijn snel en mobielvriendelijk, met basis SEO. In het Groei pakket en hoger richten wij ons ook op lokale zoekopdrachten in Rotterdam. Zo wordt u gevonden door klanten die actief zoeken naar uw dienst of
             product in de buurt.
           </p>
           <p>
@@ -79,8 +78,7 @@ export default function RotterdamPage() {
           <p>
             Lokale SEO voor Rotterdam is een van onze specialiteiten. Zoekopdrachten als
             "aannemer Rotterdam-Zuid" of "tandarts Rotterdam-Centrum" worden dagelijks
-            ingevoerd. Wij zorgen dat u bij die zoekopdrachten zichtbaar
-            bent, zowel in de organische resultaten als in Google Maps.
+            ingevoerd. In het Groei pakket en hoger werken wij eraan dat u bij die zoekopdrachten zichtbaar wordt, zowel in de organische resultaten als in Google Maps.
           </p>
           <p>
             Met onze vaste maandprijzen weet u exact wat u betaalt. Geen verborgen kosten, geen
@@ -94,12 +92,12 @@ export default function RotterdamPage() {
       <section className="section px-4 sm:px-6 lg:px-8 bg-surface" aria-label="Kenmerken">
         <div className="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-4">
           {[
-            'Lokale SEO voor Rotterdam en regio',
-            'Google Business Profile optimalisatie',
+            'Basis SEO; lokale SEO voor Rotterdam en regio in het Groei pakket en hoger',
+            'Google Business Profile optimalisatie in het Groei pakket en hoger',
             'Snel live — gemiddeld binnen 2 weken',
             'Alle sectoren en wijken',
             'Hosting en onderhoud inbegrepen',
-            'Vaste maandprijs vanaf €49',
+            'Vaste maandprijs vanaf €49 excl. BTW',
           ].map((f) => (
             <div key={f} className="flex items-center gap-3 body text-ink">
               <CheckCircleIcon className="size-5 text-brand shrink-0" aria-hidden="true" />

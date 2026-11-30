@@ -95,14 +95,14 @@ export default function BlogLoodgieterPage() {
             <p>
               Bij Elly Apps kunt u een{' '}
               <Link href="/branche/loodgieter" className="text-brand-strong underline hover:no-underline">professionele website laten maken als loodgieter</Link>
-              {' '}vanaf €49 per maand inclusief hosting, onderhoud en basis SEO. Wilt u ook lokale vindbaarheid in meerdere steden? Dan is het Groei pakket voor €199 per maand de slimste keuze — inclusief stadspagina&apos;s en Google Business optimalisatie.
+              {' '}vanaf €49 per maand excl. BTW inclusief hosting, onderhoud en basis SEO. Wilt u ook lokale vindbaarheid in meerdere steden? Dan is het Groei pakket voor €199 per maand de slimste keuze — inclusief stadspagina&apos;s en Google Business optimalisatie.
             </p>
           </section>
 
           <section>
             <h2>Binnen twee weken online</h2>
             <p>
-              Wij leveren uw loodgieterwebsite gemiddeld binnen twee weken op. U hoeft zelf niets te regelen — wij verzorgen het ontwerp, de hosting en de SEO. U focust op uw klanten, wij zorgen dat ze u online vinden.
+              Wij leveren uw loodgieterwebsite gemiddeld binnen twee weken op. U hoeft zelf niets te regelen — wij verzorgen het ontwerp, de hosting en de SEO. U focust op uw klanten, wij werken aan uw online vindbaarheid.
             </p>
           </section>
 

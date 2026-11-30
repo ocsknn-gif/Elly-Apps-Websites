@@ -28,12 +28,12 @@ export const metadata: Metadata = {
 }
 
 const faq = [
-  { q: 'Wat kost een website laten maken in Breda?', a: 'Een website via Elly Apps begint vanaf €299 eenmalige setup plus €49 per maand, inclusief hosting, onderhoud en basis SEO-optimalisatie. De prijs hangt af van het aantal pagina\'s en de gewenste functionaliteit. Vraag een gratis offerte aan voor een exacte prijs.' },
+  { q: 'Wat kost een website laten maken in Breda?', a: 'Een website via Elly Apps begint vanaf €299 eenmalige setup plus €49 per maand excl. BTW, inclusief hosting, onderhoud en basis SEO-optimalisatie. De prijs hangt af van het aantal pagina\'s en de gewenste functionaliteit. Vraag een gratis offerte aan voor een exacte prijs.' },
   { q: 'Hoe snel is mijn website klaar?', a: 'Websites zijn gemiddeld binnen twee weken live. Bij complexere projecten stemmen we de planning vooraf af.' },
-  { q: 'Wordt mijn website gevonden in Google?', a: 'Ja. Wij optimaliseren elke website voor zoekmachines, met extra aandacht voor lokale zoektermen in Breda en omgeving.' },
+  { q: 'Wordt mijn website gevonden in Google?', a: 'Ja. Basis SEO zit in elk pakket. In het Groei pakket en hoger richten wij ons ook op lokale zoektermen in Breda en omgeving.' },
   { q: 'Bouwen jullie ook webshops?', a: 'Ja, wij bouwen webshops voor ondernemers in Breda. Neem contact op voor de mogelijkheden en een offerte.' },
   { q: 'Werken jullie alleen in Breda?', a: 'Nee, wij werken voor ondernemers door heel Nederland. Maar wij kennen de Bredase markt goed en helpen lokale bedrijven graag.' },
-  { q: 'Zit er een maandelijkse kost aan vast?', a: 'Ja, naast de eenmalige setup van €299 betaalt u €49 per maand. Dat is inclusief hosting, onderhoud en basis SEO-optimalisatie.' },
+  { q: 'Zit er een maandelijkse kost aan vast?', a: 'Ja, naast de eenmalige setup van €299 betaalt u €49 per maand excl. BTW. Dat is inclusief hosting, onderhoud en basis SEO-optimalisatie.' },
 ]
 
 // Schema komt uit dezelfde items als de zichtbare FAQ, zodat ze altijd gelijk lopen
@@ -72,7 +72,7 @@ export default function BredaPage() {
       <section className="section px-4 sm:px-6 lg:px-8 bg-bg">
         <div className="max-w-4xl mx-auto space-y-5 body text-muted">
           <p>Ben je ondernemer in Breda en wil je online beter gevonden worden? Een professionele website is tegenwoordig onmisbaar. Of je nu een winkel in het centrum runt, een bouwbedrijf hebt in Teteringen of een dienst aanbiedt in de regio — Elly Apps bouwt een website die past bij jouw bedrijf en jouw doelgroep.</p>
-          <p>Breda is een groeiende stad met een levendige ondernemersscene. Van de sfeervolle binnenstad tot de moderne bedrijventerreinen — de concurrentie is groot. Met een sterke online aanwezigheid val jij op. Elly Apps combineert strak design, snelle laadtijden en lokale SEO zodat jouw website gevonden wordt door klanten in Breda en omgeving.</p>
+          <p>Breda is een groeiende stad met een levendige ondernemersscene. Van de sfeervolle binnenstad tot de moderne bedrijventerreinen — de concurrentie is groot. Met een sterke online aanwezigheid val jij op. Elly Apps combineert strak design, snelle laadtijden en, vanaf het Groei pakket, lokale SEO zodat jouw website gevonden wordt door klanten in Breda en omgeving.</p>
           <p>Wij kennen de Bredase markt. We bouwen websites die aansluiten bij de lokale doelgroep — van de horeca in de binnenstad tot de zorg- en bouwsector. Onze klanten kiezen voor ons omdat we snel werken, eerlijk communiceren en resultaat leveren. Na de oplevering laten wij je niet los: wij bieden doorlopend onderhoud zodat jouw website altijd up-to-date blijft.</p>
         </div>
       </section>

@@ -76,7 +76,7 @@ export default function WatKostEenWebsitePage() {
           </p>
           <p>
             Bij Elly Apps hanteren wij een transparant abonnementsmodel. U betaalt een eenmalige
-            setup vanaf €299 en daarna een vaste maandprijs vanaf €49. Daarin zijn hosting,
+            setup vanaf €299 en daarna een vaste maandprijs vanaf €49 (excl. BTW). Daarin zijn hosting,
             SSL-certificaat, technische updates en basis SEO inbegrepen. Geen verrassingen achteraf.
           </p>
 
@@ -130,7 +130,7 @@ export default function WatKostEenWebsitePage() {
           <h2>Wat krijgt u bij Elly Apps?</h2>
           <p>
             Bij Elly Apps betaalt u een eerlijke vaste prijs voor een complete online aanwezigheid.
-            In ons Starter pakket (€299 setup + €49/mnd) krijgt u een professionele website,
+            In ons Starter pakket (€299 setup + €49/mnd excl. BTW) krijgt u een professionele website,
             hosting, SSL, basis SEO en maandelijks beheer. In ons Groei pakket (€499 setup + €199/mnd)
             voegen we lokale SEO, Google Business optimalisatie en performance rapportage toe.
             Voor grotere projecten is er het Pro pakket met maatwerk mogelijkheden.

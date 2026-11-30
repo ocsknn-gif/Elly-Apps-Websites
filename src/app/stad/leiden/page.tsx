@@ -28,9 +28,9 @@ export const metadata: Metadata = {
 }
 
 const faq = [
-  { q: 'Wat kost een website laten maken in Leiden?', a: 'Een website via Elly Apps begint vanaf €299 eenmalige setup plus €49 per maand, inclusief hosting, onderhoud en basis SEO-optimalisatie. De prijs hangt af van het aantal pagina\'s en de gewenste functionaliteit. Vraag een gratis offerte aan voor een exacte prijs.' },
+  { q: 'Wat kost een website laten maken in Leiden?', a: 'Een website via Elly Apps begint vanaf €299 eenmalige setup plus €49 per maand excl. BTW, inclusief hosting, onderhoud en basis SEO-optimalisatie. De prijs hangt af van het aantal pagina\'s en de gewenste functionaliteit. Vraag een gratis offerte aan voor een exacte prijs.' },
   { q: 'Hoe snel is mijn website klaar?', a: 'Websites zijn gemiddeld binnen twee weken live. Bij complexere projecten stemmen we de planning vooraf af.' },
-  { q: 'Wordt mijn website gevonden in Google?', a: 'Ja. Wij optimaliseren elke website voor zoekmachines, met extra aandacht voor lokale zoektermen in Leiden en omgeving.' },
+  { q: 'Wordt mijn website gevonden in Google?', a: 'Ja. Basis SEO zit in elk pakket. In het Groei pakket en hoger richten wij ons ook op lokale zoektermen in Leiden en omgeving.' },
   { q: 'Bouwen jullie ook webshops in Leiden?', a: 'Ja, wij bouwen webshops voor ondernemers in Leiden. Neem contact op voor de mogelijkheden en een offerte.' },
   { q: 'Werken jullie ook buiten Leiden?', a: 'Ja, we bedienen ook ondernemers in Leiderdorp, Voorschoten, Zoeterwoude, Alphen aan den Rijn en andere plaatsen rondom Leiden.' },
   { q: 'Is mijn website geschikt voor startups en kennisbedrijven?', a: 'Zeker. Wij hebben ervaring met websites voor startups, scale-ups en kennisintensieve bedrijven — inclusief professionele uitstraling en technische optimalisatie.' },
@@ -73,7 +73,7 @@ export default function LeidenPage() {
         <div className="max-w-4xl mx-auto space-y-5 body text-muted">
           <p>Leiden is een van de oudste en meest dynamische steden van Nederland. Bekend om de Universiteit Leiden, de grachten en de levendige Haarlemmerstraat, trekt de stad zowel studenten als ondernemers uit alle sectoren aan. De markt is competitief — wie niet zichtbaar is online, mist klanten.</p>
           <p>Elly Apps bouwt voor Leidse ondernemers websites die professioneel ogen en hoog scoren in Google. Of u nu een winkel heeft in de binnenstad, een consultancybedrijf runt nabij de universiteit of diensten aanbiedt aan startups en kennisbedrijven in de regio — wij bouwen een website die aansluit bij uw doelgroep.</p>
-          <p>Een effectieve website voor een Leids bedrijf bevat altijd een duidelijke omschrijving van uw diensten, uw werkgebied in Leiden en omgeving, klantbeoordelingen, een contactformulier en lokale SEO-optimalisatie. Onze websites worden volledig beheerd geleverd: hosting, SSL, updates en technisch onderhoud zijn inbegrepen. Het hele traject duurt gemiddeld twee weken.</p>
+          <p>Een effectieve website voor een Leids bedrijf bevat altijd een duidelijke omschrijving van uw diensten, uw werkgebied in Leiden en omgeving, klantbeoordelingen, en een contactformulier. Lokale SEO-optimalisatie zit in het Groei pakket en hoger. Onze websites worden volledig beheerd geleverd: hosting, SSL, updates en technisch onderhoud zijn inbegrepen. Het hele traject duurt gemiddeld twee weken.</p>
         </div>
       </section>
 

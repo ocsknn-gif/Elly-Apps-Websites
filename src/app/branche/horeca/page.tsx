@@ -37,11 +37,11 @@ const schema = {
 }
 
 const faqItems = [
-  { q: 'Wat kost een horeca website laten maken?', a: 'Een professionele horecawebsite bij Elly Apps begint vanaf €299 eenmalige setup en €49 per maand. Daarin zijn hosting, SSL, updates en basis SEO inbegrepen. Voor uitgebreidere functies zoals online reserveringen of bestelsystemen zijn aparte uitbreidingen op offerte mogelijk.' },
+  { q: 'Wat kost een horeca website laten maken?', a: 'Een professionele horecawebsite bij Elly Apps begint vanaf €299 eenmalige setup en €49 per maand excl. BTW. Daarin zijn hosting, SSL, updates en basis SEO inbegrepen. Voor uitgebreidere functies zoals online reserveringen of bestelsystemen zijn aparte uitbreidingen op offerte mogelijk.' },
   { q: 'Kan ik zelf mijn menu bijwerken op de website?', a: 'Ja. Wij bouwen een eenvoudig beheerpaneel waarmee u zelf uw menu kunt bijwerken — geen technische kennis nodig. Verandert er een prijs of een gerecht? U past het zelf aan in enkele klikken.' },
   { q: 'Werken jullie ook met bezorging of afhaal?', a: 'Ja. Wij kunnen een online bestelmodule integreren waarmee gasten direct via uw website kunnen bestellen voor bezorging of afhaal — zonder commissie aan platformen als Thuisbezorgd of Uber Eats.' },
   { q: 'Hoe snel kan mijn horeca website live?', a: 'Wij leveren gemiddeld binnen twee weken op. Na een gratis kennismakingsgesprek starten wij direct met het ontwerp en de technische opzet.' },
-  { q: 'Zijn Google Maps en reviews inbegrepen?', a: 'Ja. Wij optimaliseren uw Google Business Profile en integreren uw reviews op de website. Dit verhoogt zowel uw vindbaarheid als het vertrouwen van nieuwe gasten.' },
+  { q: 'Zijn Google Maps en reviews inbegrepen?', a: 'In het Groei pakket en hoger optimaliseren wij uw Google Business Profile. Ook integreren wij uw reviews op de website. Dit verhoogt zowel uw vindbaarheid als het vertrouwen van nieuwe gasten.' },
 ]
 
 export default function HorecaPage() {
@@ -63,7 +63,7 @@ export default function HorecaPage() {
         <div className="max-w-4xl mx-auto">
           <p className="text-sm text-brand-strong font-medium mb-2">Branche</p>
           <h1 className="h1 text-ink">Horeca website laten maken</h1>
-          <p className="body-lg text-muted mt-4">Een professionele horecawebsite met online menu en basis SEO — volledig beheerd vanaf €49 per maand.</p>
+          <p className="body-lg text-muted mt-4">Een professionele horecawebsite met online menu en basis SEO — volledig beheerd vanaf €49 per maand excl. BTW.</p>
         </div>
       </section>
 
@@ -99,8 +99,7 @@ export default function HorecaPage() {
           <p>
             Wanneer iemand zoekt op "restaurant Amsterdam-West" of "sushi bezorgen Utrecht",
             bepaalt Google welke bedrijven hoog verschijnen op basis van drie factoren:
-            relevantie, afstand en bekendheid. Wij optimaliseren uw website en Google Business
-            Profile op alle drie deze factoren. Wij voegen de juiste zoekwoorden toe, zorgen
+            relevantie, afstand en bekendheid. In het Groei pakket en hoger optimaliseren wij uw website en Google Business Profile op deze factoren. Wij voegen de juiste zoekwoorden toe, zorgen
             voor consistente NAP-gegevens (naam, adres, telefoonnummer) en helpen u actief
             meer reviews te verzamelen. Zo wordt uw zaak beter vindbaar via Google.
           </p>
@@ -128,7 +127,7 @@ export default function HorecaPage() {
             'Online menu met foto\'s en allergenen',
             'Reserveringssysteem (optionele uitbreiding)',
             'Bestelmodule zonder commissie',
-            'Lokale SEO en Google Business',
+            'Lokale SEO en Google Business in het Groei pakket en hoger',
             'Reviews integratie',
             'Volledig beheerd, vaste prijs',
           ].map((f) => (

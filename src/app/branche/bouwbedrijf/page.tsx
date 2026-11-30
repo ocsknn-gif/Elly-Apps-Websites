@@ -40,7 +40,7 @@ const faqItems = [
   { q: 'Wat moet er op de website van een bouwbedrijf staan?', a: 'Een effectieve bouwbedrijfswebsite bevat: een portfolio met afgeronde projecten (bij voorkeur met voor/na-foto\'s), een duidelijke dienstenpagina, referenties van tevreden klanten, een offerteformulier en uw contactgegevens. Lokale SEO (Groei pakket en hoger) helpt u gevonden te worden door mensen die zoeken op "aannemer [stad]".' },
   { q: 'Hoe laat ik mijn portfolio zien op mijn website?', a: 'Wij bouwen een professionele portfolio sectie waar u uw afgeronde projecten kunt tonen met foto\'s, een korte beschrijving en de gebruikte materialen of technieken. U kunt dit zelf bijwerken via een eenvoudig beheerpaneel.' },
   { q: 'Kan ik online offertes aanvragen via mijn website?', a: 'Ja. Wij integreren een slim offerteformulier waarbij potentiële klanten hun project kunnen beschrijven, foto\'s kunnen uploaden en hun contactgegevens invullen. U ontvangt direct een melding en kunt snel reageren.' },
-  { q: 'Werken jullie ook voor zelfstandige aannemers?', a: 'Absoluut. Ons Starter pakket (€49/mnd) is bedoeld voor zelfstandige aannemers die een professionele online aanwezigheid willen. Volledig beheerd en betaalbaar.' },
+  { q: 'Werken jullie ook voor zelfstandige aannemers?', a: 'Absoluut. Ons Starter pakket (€49/mnd excl. BTW) is bedoeld voor zelfstandige aannemers die een professionele online aanwezigheid willen. Volledig beheerd en betaalbaar.' },
 ]
 
 export default function BouwbedrijfPage() {
@@ -111,7 +111,7 @@ export default function BouwbedrijfPage() {
             Met een professionele Elly Apps website kunt u
             zich onderscheiden van de concurrentie. Onze websites zijn ontworpen om vertrouwen te
             wekken: strak, overzichtelijk en gericht op conversie. Voor een vaste maandprijs
-            vanaf €49 heeft u een complete online aanwezigheid inclusief hosting, updates en
+            vanaf €49 per maand excl. BTW heeft u een complete online aanwezigheid inclusief hosting, updates en
             technische ondersteuning.
           </p>
         </div>

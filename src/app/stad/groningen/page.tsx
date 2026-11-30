@@ -28,10 +28,10 @@ export const metadata: Metadata = {
 }
 
 const faq = [
-  { q: 'Hoe zorg je dat ik gevonden word in Groningen op Google?', a: 'We optimaliseren uw website specifiek voor Groningen en omgeving. We verwerken lokale zoektermen zoals "website laten maken Groningen" in uw paginateksten, titels en meta descriptions. Met het Groei pakket en hoger optimaliseren we ook uw Google Business Profile.' },
+  { q: 'Hoe zorg je dat ik gevonden word in Groningen op Google?', a: 'In het Groei pakket en hoger optimaliseren wij uw website specifiek voor Groningen en omgeving. Wij verwerken dan lokale zoektermen zoals "website laten maken Groningen" in uw paginateksten, titels en meta descriptions. Ook optimaliseren wij dan uw Google Business Profile.' },
   { q: 'Hoe snel kan mijn website live staan in Groningen?', a: 'Gemiddeld staat uw website binnen twee weken live. Na een kort intakegesprek verwerken wij alles voor u.' },
   { q: 'Maken jullie websites voor alle branches in Groningen?', a: 'Ja. Wij bouwen websites voor ondernemers in elke branche.' },
-  { q: 'Is een website voor een klein Gronings bedrijf betaalbaar?', a: 'Absoluut. Onze websites beginnen vanaf €49 per maand met een eenmalige setup van €299, inclusief hosting, onderhoud en basis SEO.' },
+  { q: 'Is een website voor een klein Gronings bedrijf betaalbaar?', a: 'Absoluut. Onze websites beginnen vanaf €49 per maand excl. BTW met een eenmalige setup van €299, inclusief hosting, onderhoud en basis SEO.' },
   { q: 'Werken jullie ook in de regio rondom Groningen?', a: 'Ja, we bedienen ook ondernemers in Assen, Drachten, Emmen, Leeuwarden en andere gemeenten rondom Groningen.' },
   { q: 'Kan ik ook een webshop laten maken in Groningen?', a: 'Ja, we bouwen ook webshops voor Groningse ondernemers — snel, veilig en goed vindbaar in Google Groningen.' },
 ]

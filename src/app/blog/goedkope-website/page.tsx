@@ -116,7 +116,7 @@ export default function GoedkopeWebsitePage() {
             onderhoud en SEO-basis.
           </p>
           <p>
-            Dit is precies wat Elly Apps doet. Voor €299 setup en €49 per maand heeft u een
+            Dit is precies wat Elly Apps doet. Voor €299 setup en €49 per maand excl. BTW heeft u een
             professionele website met basis SEO die wij volledig beheren. Geen verrassingen,
             geen losse facturen voor elke aanpassing, geen technische zorgen. U betaalt een eerlijke
             prijs voor een complete dienst.

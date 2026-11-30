@@ -35,7 +35,7 @@ const schema = serviceSchema({
 })
 
 const faqItems = [
-  { q: 'Wat kost een website voor mijn kapsalon?', a: 'U betaalt een eenmalig startbedrag voor het ontwerp en de bouw, en daarna een vast bedrag vanaf €49 per maand voor hosting, onderhoud, updates en beveiliging. Geen verrassingen achteraf. Bekijk onze pakketten op de prijzenpagina voor een exact overzicht.' },
+  { q: 'Wat kost een website voor mijn kapsalon?', a: 'U betaalt een eenmalig startbedrag voor het ontwerp en de bouw, en daarna een vast bedrag vanaf €49 per maand excl. BTW voor hosting, onderhoud, updates en beveiliging. Geen verrassingen achteraf. Bekijk onze pakketten op de prijzenpagina voor een exact overzicht.' },
   { q: 'Kunnen klanten online een afspraak boeken?', a: 'Dat kan, als aparte uitbreiding. Een online afsprakensysteem zit niet in de websitepakketten, maar wij kunnen het voor u integreren: het neemt 24/7 boekingen aan, stuurt bevestigingen en herinneringen en kan gekoppeld worden aan uw agenda. De prijs hangt af van uw wensen; neem contact op voor een vrijblijvende offerte.' },
   { q: 'Hoe snel staat mijn kapperswebsite online?', a: 'Gemiddeld staat uw website binnen twee weken live. Na een korte intake bouwen wij een eerste versie die u kunt bekijken en aanpassen, waarna wij de site publiceren en, in het Groei pakket en hoger, de lokale SEO inrichten.' },
   { q: 'Word ik gevonden door klanten in mijn stad?', a: 'In het Groei pakket en hoger richten wij de website specifiek hierop in. Dan optimaliseren wij uw pagina voor zoektermen als "kapper [uw stad]" en zorgen wij dat uw Google Bedrijfsprofiel klopt met openingstijden, foto\'s en reviews, zodat u beter vindbaar kunt zijn in Google Maps en de lokale resultaten.' },
@@ -120,7 +120,7 @@ export default function KapperPage() {
           <h2 id="prijs-titel" className="h3 text-ink mb-3">Wat kost een kapperswebsite?</h2>
           <p className="body text-muted mb-6">
             U betaalt een eenmalig startbedrag voor ontwerp en bouw, en daarna een vaste maandprijs
-            <strong className="text-ink"> vanaf €49 per maand</strong> voor hosting, onderhoud,
+            <strong className="text-ink"> vanaf €49 per maand excl. BTW</strong> voor hosting, onderhoud,
             updates en beveiliging. Een online afsprakensysteem is een aparte uitbreiding op offertebasis. Geen verrassingen op de factuur.
           </p>
           <Link href="/prijzen" className={buttonVariants()}>

@@ -55,7 +55,7 @@ export default function LoodgieterPage() {
             Als loodgieter draait alles om bereikbaarheid en vertrouwen. Klanten die een lekkage
             of verstopte afvoer hebben, zoeken online naar een betrouwbare loodgieter in hun
             buurt. Als uw bedrijf dan niet zichtbaar is in Google, loopt u die opdrachten mis. Een
-            professionele website — gecombineerd met lokale SEO — zorgt ervoor dat u precies op
+            professionele website — gecombineerd met lokale SEO (Groei pakket en hoger) — zorgt ervoor dat u precies op
             het juiste moment gevonden wordt.
           </p>
           <p>
@@ -66,9 +66,7 @@ export default function LoodgieterPage() {
             snel een loodgieter nodig hebben, zoeken via hun smartphone.
           </p>
           <p>
-            Lokale vindbaarheid is voor loodgieters cruciaal. Wij optimaliseren uw website voor
-            lokale zoektermen zoals "loodgieter [stad]" en "loodgieter spoed [regio]". Daarnaast
-            zorgen wij voor een volledig ingevuld Google Business Profile, zodat u ook in Google
+            Lokale vindbaarheid is voor loodgieters cruciaal. In het Groei pakket en hoger optimaliseren wij uw website voor lokale zoektermen zoals "loodgieter [stad]" en "loodgieter spoed [regio]". Daarnaast zorgen wij dan voor een volledig ingevuld Google Business Profile, zodat u ook in Google
             Maps verschijnt en klanten direct uw openingstijden, telefoonnummer en reviews kunnen
             zien.
           </p>
@@ -90,7 +88,7 @@ export default function LoodgieterPage() {
       <section className="section px-4 sm:px-6 lg:px-8 bg-surface" aria-label="Kenmerken">
         <div className="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-4">
           {[
-            'Lokale SEO voor uw werkgebied',
+            'Lokale SEO voor uw werkgebied in het Groei pakket en hoger',
             'Spoedaanvraag knop prominent zichtbaar',
             'Google Business Profile optimalisatie',
             'Reviews sectie en beheer',

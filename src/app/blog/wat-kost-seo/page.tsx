@@ -73,7 +73,7 @@ export default function WatKostSEOPage() {
           </p>
           <p>
             Bij Elly Apps hebben wij SEO geïntegreerd in onze pakketten. In het Groei pakket
-            (€199/mnd) is lokale SEO inclusief: zoekwoordoptimalisatie, Google Business en
+            (€199/mnd excl. BTW) is lokale SEO inclusief: zoekwoordoptimalisatie, Google Business en
             performance rapportage. Zo betaalt u een vaste prijs zonder verrassing.
           </p>
 
